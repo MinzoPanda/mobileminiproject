@@ -1,6 +1,6 @@
 # mobileminiproject1
 
-A new Flutter project.
+This Project have been done alone (Muhammad Bin Baba Noor) but using friend laptop 
 
 ## Getting Started
 
