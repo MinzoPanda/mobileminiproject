@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542421550698",
+    "project_id": "halllooker",
+    "storage_bucket": "halllooker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542421550698:android:8a54102733f3b4d0332c13",
+        "android_client_info": {
+          "package_name": "com.example.mobileminiproject1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBqIFWMKF1TW0wRZ26C83o_cMbC_QbO1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
